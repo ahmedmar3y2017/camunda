@@ -1,0 +1,25 @@
+{
+  "components": [
+    {
+      "label": "Age",
+      "type": "number",
+      "layout": {
+        "row": "Row_192w1jt",
+        "columns": null
+      },
+      "id": "Field_13y88q5",
+      "key": "age",
+      "description": "Age user",
+      "properties": {}
+    }
+  ],
+  "type": "default",
+  "id": "Form_133mbwy",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.40.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
